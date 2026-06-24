@@ -124,8 +124,6 @@ function renderLoot()
     }
     
     document.getElementById("totalLoot").innerHTML = lootTotal.toFixed(2);
-    
-
 
     if (party > 0 && !isNaN(party)) 
     {
